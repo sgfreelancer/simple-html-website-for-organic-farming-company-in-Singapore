@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Harvest Organic Farm Singapore</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        line-height:1.6;
+        color:#333;
+    }
+
+    header{
+        background:#2e7d32;
+        color:white;
+        padding:20px 0;
+    }
+
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+    }
+
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    nav ul{
+        list-style:none;
+        display:flex;
+    }
+
+    nav ul li{
+        margin-left:20px;
+    }
+
+    nav ul li a{
+        color:white;
+        text-decoration:none;
+    }
+
+    .hero{
+        background:url('https://images.unsplash.com/photo-1464226184884-fa280b87c399') center/cover;
+        height:500px;
+        color:white;
+        display:flex;
+        align-items:center;
+        text-align:center;
+    }
+
+    .hero-content{
+        width:100%;
+        background:rgba(0,0,0,0.5);
+        padding:40px;
+    }
+
+    .hero h1{
+        font-size:48px;
+        margin-bottom:15px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:20px;
+        padding:12px 25px;
+        background:#4caf50;
+        color:white;
+        text-decoration:none;
+        border-radius:5px;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+    .services{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:25px;
+        margin-top:30px;
+    }
+
+    .card{
+        background:#f4f4f4;
+        padding:25px;
+        border-radius:8px;
+        text-align:center;
+    }
+
+    .about{
+        background:#f9f9f9;
+    }
+
+    .contact{
+        background:#2e7d32;
+        color:white;
+        text-align:center;
+    }
+
+    footer{
+        background:#222;
+        color:white;
+        text-align:center;
+        padding:15px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h2>Green Harvest</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Fresh Organic Farming in Singapore</h1>
+        <p>Growing healthy vegetables, fruits, and herbs using sustainable farming practices.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>
+            Green Harvest Organic Farm is dedicated to producing fresh, nutritious,
+            and chemical-free produce for homes, restaurants, and businesses across
+            Singapore. Our environmentally friendly farming methods help preserve
+            nature while delivering quality products to our customers.
+        </p>
+    </div>
+</section>
+
+<section id="services">
+    <div class="container">
+        <h2>Our Organic Products</h2>
+
+        <div class="services">
+            <div class="card">
+                <h3>Organic Vegetables</h3>
+                <p>Fresh leafy greens, tomatoes, cucumbers, and seasonal vegetables.</p>
+            </div>
+
+            <div class="card">
+                <h3>Organic Fruits</h3>
+                <p>Naturally grown fruits harvested for freshness and flavor.</p>
+            </div>
+
+            <div class="card">
+                <h3>Herbs & Microgreens</h3>
+                <p>Premium herbs and microgreens for homes and restaurants.</p>
+            </div>
+
+            <div class="card">
+                <h3>Farm Supply</h3>
+                <p>Bulk supply solutions for retailers, cafes, and food businesses.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Green Harvest Organic Farm Singapore</p>
+        <p>Phone: +65 6123 4567</p>
+        <p>Email: info@greenharvest.sg</p>
+        <p>Website: www.greenharvest.sg</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Green Harvest Organic Farm Singapore. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
